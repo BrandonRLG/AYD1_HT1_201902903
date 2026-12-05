@@ -8,7 +8,7 @@ app.json.ensure_ascii = False
 def favorita():
     return jsonify({
         "nombre": "Brandon René López García",
-        "cancion_favorita": "OSADÍA"
+        "album_favorito": "Celebrando a una Leyenda (En Vivo)"
     })
 
 
